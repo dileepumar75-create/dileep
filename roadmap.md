@@ -1,0 +1,4 @@
+- [ ] Replace the portfolio sections with the requested SilentLegend one-page design.
+- [ ] Add persistent editable portfolio content, secure owner sign-in, and protected dashboard after Cloud/account setup.
+- [ ] Verify public sections, responsive layout, and the complete owner editing flow; check logs and commit.
+- [ ] Add owner profile and role-backed onboarding once the owner email is provided.
